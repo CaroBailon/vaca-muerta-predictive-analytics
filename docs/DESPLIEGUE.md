@@ -2,7 +2,7 @@
 
 Guía para poner `src/app.py` en un servidor público y poder demostrarla en vivo.
 
-> ✅ **Este proyecto ya está desplegado en Render:** <https://entregafinal-data-science.onrender.com/docs>
+> ✅ **Este proyecto ya está desplegado en Render:** <https://vaca-muerta-carolina.onrender.com/docs>
 >
 > Lo que sigue documenta cómo se hizo y cómo repetirlo, en Render o en las alternativas.
 
@@ -16,7 +16,7 @@ demostración en clase es una ventaja concreta.
 
 Lo único que hace falta:
 
-- El repositorio en GitHub, que ya está: `github.com/FrancoMalacalza01/entrega-final-data-science`
+- El repositorio en GitHub, que ya está: `github.com/CaroBailon/vaca-muerta-predictive-analytics`
 - Una cuenta en la plataforma elegida (se crea con la cuenta de GitHub)
 
 **No hace falta entrenar nada**: `models/modelo.joblib` está versionado en el repositorio, así
@@ -41,7 +41,7 @@ Y abrir **http://127.0.0.1:8000/docs**. Si eso anda, lo que siga es configuraci�
 
 1. Entrar a **render.com** e iniciar sesión con GitHub.
 2. **New** → **Web Service**.
-3. Conectar el repositorio `entrega-final-data-science`. Si no aparece, usar **Configure account**
+3. Conectar el repositorio `vaca-muerta-predictive-analytics`. Si no aparece, usar **Configure account**
    y darle acceso a Render.
 
 ### 2. Configurar
@@ -51,7 +51,7 @@ ya está definida y no hay que escribir comandos.
 
 | Campo | Valor |
 |---|---|
-| **Name** | `pozos-vaca-muerta` (define la URL) |
+| **Name** | `vaca-muerta-carolina` (define la URL) |
 | **Region** | la más cercana |
 | **Branch** | `main` |
 | **Runtime / Language** | **Docker** |
@@ -70,16 +70,16 @@ Si en lugar de Docker se elige el entorno de Python, hay que completar a mano:
 **Create Web Service**. El primer despliegue tarda entre cinco y diez minutos: instala pandas,
 numpy y scikit-learn, que son pesados. El registro se ve en vivo.
 
-Cuando el estado pase a **Live**, la URL es `https://pozos-vaca-muerta.onrender.com`.
+Cuando el estado pase a **Live**, la URL es `https://vaca-muerta-carolina.onrender.com`.
 
 ### 4. Comprobar
 
 ```bash
-curl https://pozos-vaca-muerta.onrender.com/health
-curl https://pozos-vaca-muerta.onrender.com/modelo
+curl https://vaca-muerta-carolina.onrender.com/health
+curl https://vaca-muerta-carolina.onrender.com/modelo
 ```
 
-Y en el navegador, **`https://pozos-vaca-muerta.onrender.com/docs`**: ésa es la dirección que
+Y en el navegador, **`https://vaca-muerta-carolina.onrender.com/docs`**: ésa es la dirección que
 va en la presentación.
 
 ### ⚠️ Lo que hay que saber antes de la demostración
